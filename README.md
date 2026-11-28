@@ -1,5 +1,5 @@
 # Daniel Tran
-### Senior Full Stack Engineer | AI & Platform Engineering
+### Senior Full Stack & AI Engineer
 
 Building scalable SaaS, AI, fintech, and Web3 products.
 
