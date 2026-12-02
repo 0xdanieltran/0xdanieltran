@@ -62,6 +62,16 @@ Sponsored discovery directory for Lovable-built websites, where builders pay to 
 
 ---
 
+### 🎰 [BTCPlay Casino](https://btcplay.vercel.app)
+
+Crypto gaming and payments platform: casino games, crypto wallets, deposits and withdrawals, and transaction-heavy money flows, built to stay reliable under heavy concurrent traffic.
+
+**Tech:** Node.js • TypeScript • MongoDB • Redis • Crypto Payments • Wallet Systems • REST APIs • Fraud Prevention
+
+🔗 **Live:** [btcplay.vercel.app](https://btcplay.vercel.app) · 📄 [Case study](https://0xdanieltran.vercel.app/project/crypto-casino)
+
+---
+
 ➡️ **More:** [Skypost AI](https://0xdanieltran.vercel.app/project/skypost-ai) · [Paint the Escape](https://0xdanieltran.vercel.app/project/paint-the-escape) · [o1 Exchange](https://0xdanieltran.vercel.app/project/o1-exchange) · [Predictefy](https://0xdanieltran.vercel.app/project/predictefy) · [all projects →](https://0xdanieltran.vercel.app/project)
 
 ---
